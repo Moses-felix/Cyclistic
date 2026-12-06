@@ -2,6 +2,8 @@
 
 *English version: [README2.md](README2.md)*
 
+**Dashboard en ligne : [Tableau Public](https://public.tableau.com/views/Cyclistic_analyse_clients_FR/Analyseclients)**
+
 **Question** : en quoi les abonnés annuels et les usagers occasionnels du vélo partagé utilisent-ils le service différemment ?
 
 Ce tableau de bord Tableau s'appuie sur les **vraies données Divvy** de Chicago, sur les 12 derniers mois (actuellement nov. 2025 – oct. 2026 : 6,1 millions de trajets). Un pipeline Python télécharge, nettoie et agrège les trajets, puis une tâche planifiée met tout à jour : nouveau mois, classeurs `.twbx`, copie OneDrive.

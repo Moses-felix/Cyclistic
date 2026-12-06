@@ -2,6 +2,8 @@
 
 *Version française : [README.md](README.md)*
 
+**Live dashboard: [Tableau Public](https://public.tableau.com/views/Cyclistic_analyse_clients_FR/Analyseclients)**
+
 **Business question**: how do annual members and casual riders use bike-share differently?
 
 This Tableau dashboard uses the **real Divvy data** from Chicago for the last 12 months (currently Nov 2025 – Oct 2026: 6.1 million trips). A Python pipeline downloads, cleans and aggregates the trips, and a scheduled task keeps everything up to date: new month, `.twbx` workbooks, OneDrive copy.
