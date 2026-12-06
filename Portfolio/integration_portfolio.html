@@ -1,0 +1,31 @@
+<!--
+  Intégration du dashboard Cyclistic (Tableau Public) dans votre portfolio Netlify.
+  Remplacez LIEN_TABLEAU_PUBLIC, LIEN_GITHUB et ID_VIDEO.
+-->
+
+<!-- A. Carte projet -->
+<article class="projet-carte" data-categorie="Tableau">
+  <img src="images/cyclistic.webp" alt="Aperçu du tableau de bord Cyclistic : abonnés et occasionnels" loading="lazy">
+  <div class="projet-contenu">
+    <span class="projet-badge">Tableau</span>
+    <h3>Cyclistic : abonnés vs occasionnels</h3>
+    <p>6,1 millions de trajets Divvy réels sur 12 mois glissants : heures, jours, saisons et durées.
+       Pipeline Python (téléchargement, nettoyage, agrégation) actualisé automatiquement.</p>
+    <p class="projet-outils">Tableau · Python (pandas) · Hyper API · GitHub Actions</p>
+    <div class="projet-liens">
+      <a href="LIEN_TABLEAU_PUBLIC" target="_blank" rel="noopener">Voir le dashboard →</a>
+      <a href="LIEN_GITHUB" target="_blank" rel="noopener">Code et notebook →</a>
+      <a href="docs/Documentation_Cyclistic_FR.pdf" target="_blank" rel="noopener">Documentation (PDF, FR) →</a>
+      <a href="docs/Documentation_Cyclistic_EN.pdf" target="_blank" rel="noopener" lang="en">Documentation (PDF, EN) →</a>
+    </div>
+    <p class="projet-credit">Design inspiré de Jhermien Paul Alejandria · données Divvy (Lyft)</p>
+  </div>
+</article>
+
+<!-- B. Dashboard intégré (format 1280 x 720) -->
+<script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+<tableau-viz src="LIEN_TABLEAU_PUBLIC" toolbar="bottom" hide-tabs width="100%" height="760"></tableau-viz>
+
+<!-- C. Vidéo de démonstration (YouTube non répertoriée) -->
+<iframe src="https://www.youtube-nocookie.com/embed/ID_VIDEO" title="Démo Cyclistic"
+        loading="lazy" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0;border-radius:12px"></iframe>

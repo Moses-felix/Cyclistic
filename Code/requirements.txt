@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7       # graphiques du résumé
+tableauhyperapi       # actualiser_twbx.py (mise à jour de l'extrait du .twbx)
+reportlab>=4.0        # Docs/construire_documentation.py (PDF)
+pillow
+gspread>=6.0          # uniquement pour l'option Google Sheets
+jupyter

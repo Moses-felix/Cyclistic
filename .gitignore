@@ -1,0 +1,12 @@
+# Clé Google : ne jamais publier
+cle_compte_service.json
+# Cache des zips et agrégats mensuels Divvy, sauvegardes, journal
+Data Source/Brut/*
+!Data Source/Brut/.gitkeep
+Data Source/Sauvegardes/
+Code/log_cyclistic.txt
+# Python / Jupyter / Hyper
+__pycache__/
+.ipynb_checkpoints/
+*.twbx.nouveau
+hyperd*.log

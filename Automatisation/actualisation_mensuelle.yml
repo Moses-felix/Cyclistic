@@ -1,0 +1,41 @@
+# GitHub Actions : chaque jour, vérifie si Divvy a publié un nouveau mois ; si oui, télécharge,
+# nettoie, agrège et envoie les données vers Google Sheets. Tableau Public relit ensuite le
+# Google Sheets une fois par jour (voir Docs/guide_publication.md, partie 5). Votre PC peut rester éteint.
+#
+# Installation :
+#   1. Copiez ce fichier dans votre dépôt sous .github/workflows/actualisation_mensuelle.yml
+#   2. Settings > Secrets and variables > Actions > New repository secret :
+#        GOOGLE_SHEET_ID = identifiant du Google Sheets
+#        GCP_SA_KEY      = contenu complet du fichier JSON du compte de service
+#   3. Onglet Actions : « Run workflow » pour un premier test (~5 min : 12 mois à télécharger).
+name: Actualisation des données Cyclistic
+
+on:
+  schedule:
+    - cron: "41 6 * * *"      # tous les jours vers 7 h 40 (heure de Paris en hiver)
+  workflow_dispatch:
+
+jobs:
+  actualiser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas numpy matplotlib gspread
+      - name: Cache des mois déjà agrégés
+        uses: actions/cache@v4
+        with:
+          path: Data Source/Brut
+          key: divvy-${{ github.run_id }}
+          restore-keys: divvy-
+      - name: Exécuter le notebook et envoyer vers Google Sheets
+        env:
+          GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
+        run: |
+          echo "$GCP_SA_KEY" > /tmp/cle.json
+          cd Code
+          python run_notebook.py Mise_a_jour_donnees_Cyclistic.ipynb \
+            --set "GOOGLE_SHEET_ID=${{ secrets.GOOGLE_SHEET_ID }}" \
+            --set "CLE_COMPTE_SERVICE=/tmp/cle.json"
