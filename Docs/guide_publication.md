@@ -22,7 +22,7 @@ Pour mettre la version en ligne à jour, refaites l'étape 2 : la publication re
 1. Créez un dépôt public `cyclistic-analyse-clients-tableau`.
 2. Poussez le dossier du projet. Le `.gitignore` exclut le journal, les sauvegardes, le cache `Data Source/Brut` (zips Divvy) et la clé Google.
 3. GitHub refuse les fichiers de plus de 100 Mo. Grâce à l'agrégation, le `.twbx` (< 2 Mo) et le CSV passent sans problème. Pour un fichier plus lourd (vidéo, ancien .pbix), utilisez une **Release** : onglet *Releases > Draft a new release*, puis glissez le fichier en pièce jointe.
-4. GitHub affiche automatiquement `README.md` (anglais) en page d'accueil. Il renvoie vers `LISEZMOI.md` (français), et inversement.
+4. GitHub affiche automatiquement `README.md` (français) en page d'accueil. Il renvoie vers `README2.md` (anglais), et inversement.
 
 ## 3. Vidéo
 - Enregistrez 60 à 90 s : le problème métier, une page, un filtre, un insight. Sous Windows, utilisez Win + Alt + R (Xbox Game Bar) ou l'outil Capture.

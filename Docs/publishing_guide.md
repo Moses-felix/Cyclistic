@@ -22,7 +22,7 @@ To update the online version, repeat step 2: publishing replaces the previous ve
 1. Create a public repository `cyclistic-analyse-clients-tableau`.
 2. Push the project folder. The `.gitignore` excludes the log, backups, the `Data Source/Brut` cache (Divvy zips) and the Google key.
 3. GitHub rejects files over 100 MB. Thanks to aggregation, the `.twbx` (< 2 MB) and the CSV go through without trouble. For a heavier file (video, old .pbix), use a **Release**: *Releases > Draft a new release* tab, then drag the file in as an attachment.
-4. GitHub displays `README.md` (English) as the repository home page. It links to `LISEZMOI.md` (French), and vice versa.
+4. GitHub displays `README.md` (French) as the repository home page. It links to `README2.md` (English), and vice versa.
 
 ## 3. Video
 - Record 60 to 90 seconds: the business problem, one page, one filter, one insight. On Windows, use Win + Alt + R (Xbox Game Bar) or the Snipping Tool.

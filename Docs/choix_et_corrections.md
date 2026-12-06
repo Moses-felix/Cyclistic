@@ -40,7 +40,7 @@ Projet d'origine : *Cyclistic Bike-Share Customer Dashboard*, de Jhermien Paul A
 15. **Version présentation reproductible** : le classeur 1920 × 1080 manquait. Il est maintenant généré par `Code/creer_version_presentation.py` à partir du classeur 1280 × 720 : taille fixe changée, mise en page conservée (coordonnées relatives), polices × 1,5.
 16. **Documentation bilingue** : `construire_documentation.py` produit un PDF français et un PDF anglais. Les chiffres cités (parts, durées, pics horaires, jour le plus chargé, saisonnalité) sont recalculés depuis les données à chaque exécution : le texte reste juste après chaque nouveau mois.
 17. **Constats corrigés** : sur les vraies données, les trajets des occasionnels durent 1,5 fois ceux des abonnés (18,0 min contre 12,1 min), et non « presque deux fois ». Les deux publics ont leur pic à 17 h ; seuls les abonnés ont aussi un pic le matin (8 h).
-18. **Documentation en anglais** : `README.md`, `Docs/data_dictionary.md`, `Docs/design_choices_and_fixes.md`, `Docs/publishing_guide.md` et `Portfolio/project_description_EN.md`.
+18. **Documentation en anglais** : `README2.md`, `Docs/data_dictionary.md`, `Docs/design_choices_and_fixes.md`, `Docs/publishing_guide.md` et `Portfolio/project_description_EN.md`.
 
 ## Limites
 - **Délai de publication.** Divvy publie chaque mois avec environ 5 jours de décalage : les données ont toujours au moins un mois de retard.
