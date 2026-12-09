@@ -57,7 +57,7 @@ Cyclistic_dashboard/
 │   ├── Brut/                               ← cache par mois (exclu de OneDrive et de Git)
 │   └── Sauvegardes/
 ├── Docs/
-│   ├── Documentation_Cyclistic_FR.pdf · Documentation_Cyclistic_EN.pdf · construire_documentation.py
+│   ├── Cyclistic_FR.pdf · Cyclistic_EN.pdf · construire_documentation.py
 │   ├── dictionnaire_donnees.md · choix_et_corrections.md · guide_publication.md   (FR)
 │   └── data_dictionary.md · design_choices_and_fixes.md · publishing_guide.md      (EN)
 ├── Ecrans/        ← vos captures (voir Ecrans/LISEZMOI.md)

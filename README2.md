@@ -8,7 +8,7 @@
 
 This Tableau dashboard uses the **real Divvy data** from Chicago for the last 12 months (currently Nov 2025 – Oct 2026: 6.1 million trips). A Python pipeline downloads, cleans and aggregates the trips, and a scheduled task keeps everything up to date: new month, `.twbx` workbooks, OneDrive copy.
 
-The dashboard itself is in French. The English PDF (`Docs/Documentation_Cyclistic_EN.pdf`) explains it and translates the labels.
+The dashboard itself is in French. The English PDF (`Docs/Cyclistic_EN.pdf`) explains it and translates the labels.
 
 > Original design: **Jhermien Paul Alejandria** (*Cyclistic Bike-Share Customer Dashboard*, Google Data Analytics case study).
 > Adaptation, French translation, data pipeline, KPI fixes and automation: **Moise Hounmenou**.
@@ -71,7 +71,7 @@ Cyclistic_dashboard/
 │   ├── Brut/                               ← monthly cache (excluded from OneDrive and Git)
 │   └── Sauvegardes/                        ← backups
 ├── Docs/
-│   ├── Documentation_Cyclistic_FR.pdf · Documentation_Cyclistic_EN.pdf · construire_documentation.py
+│   ├── Cyclistic_FR.pdf · Cyclistic_EN.pdf · construire_documentation.py
 │   ├── dictionnaire_donnees.md · choix_et_corrections.md · guide_publication.md   (FR)
 │   └── data_dictionary.md · design_choices_and_fixes.md · publishing_guide.md      (EN)
 ├── Ecrans/        ← your screenshots (see Ecrans/LISEZMOI.md)
